@@ -3,7 +3,7 @@
 
 1) Installation: 
 
-    * [From source](https://github.com/my5G/my5G-non3GPP-access/wiki/Install-from-source)
+    * [From source](https://github.com/my5G/IOTSDGW_ORQUESTRATOR/wiki/Install-from-source)
 
 2) [How to use](https://github.com/my5G/my5G-non3GPP-access/wiki/Usage)
 
