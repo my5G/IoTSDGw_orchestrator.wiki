@@ -14,3 +14,12 @@ User-plane Supporting Packages
 $ sudo apt -y update
 $ sudo apt -y install git gcc g++ cmake autoconf libtool pkg-config libmnl-dev libyaml-dev
 ```
+
+Software Dependencies
+   - Docker and Docker-compose
+   ```shell
+   $ sudo apt update && sudo apt -y upgrade
+   $ sudo apt install -y docker
+   $ sudo apt install -y docker-compose
+   ```
+  
