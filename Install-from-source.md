@@ -12,11 +12,16 @@ cd gtp5g
 make
 sudo make install
 ```
-### Install 5G Core [free5gc](https://www.free5gc.org/installations/stage-3/): ###
-
+### Install 5G Core ###
+* Install from source: [free5gc](https://www.free5gc.org/installations/stage-3/): 
+* Install from Docker:
 ```bash
 $ cd IoTSDGw-orchestrator
 $ git checkout atualizacao-core
 $ sudo make base
+```
+### Install my5G - UE ###
+```shell
+$ cd IoTSDGw-orchestrator
 $ sudo make non3gpp
 ```
