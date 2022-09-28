@@ -20,7 +20,7 @@ $ cd IoTSDGw-orchestrator
 $ git checkout atualizacao-core
 $ sudo make base
 ```
-### Install my5G - UE ###
+### Install my5G - non3GPP access ###
 ```shell
 $ cd IoTSDGw-orchestrator
 $ sudo make non3gpp
