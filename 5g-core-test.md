@@ -1,11 +1,9 @@
-Run:
-   * Core NFs
+Run Core
    ```shell
    $ cd IoTSDGw_orchestrator/orchestrators/non-3GPP_Access_Only
    $ sudo docker-compose up -d
    ```
-Check NFs:
-   * Core NFs
+Check NFs
    ```shell
    $ cd IoTSDGw_orchestrator/orchestrators/non-3GPP_Access_Only
    $ sudo docker-compose ps
