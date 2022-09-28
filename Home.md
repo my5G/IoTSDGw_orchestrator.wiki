@@ -6,8 +6,8 @@
     * [From source](https://github.com/my5G/IOTSDGW_ORCHESTRATOR/wiki/Install-from-source)
 
 2) Testing non-3GPP Access:
-   * [5G-Core Test](https://github.com/my5G/IoTSDGw_orchestrator/wiki/5g-core-test)
-   * [Video](https://youtu.be/BZRsc-v_-FM)
+   * [5G-Core test tutorial](https://github.com/my5G/IoTSDGw_orchestrator/wiki/5g-core-test)
+   * [Video tutorial](https://youtu.be/BZRsc-v_-FM)
 
 3) Use cases:
 
