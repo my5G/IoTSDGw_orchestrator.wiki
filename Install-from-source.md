@@ -12,12 +12,11 @@ cd gtp5g
 make
 sudo make install
 ```
-### Compilation: ###
+### Install 5G Core [free5gc](https://www.free5gc.org/installations/stage-3/): ###
 
 ```bash
-cd ~
-git clone --recursive https://github.com/my5G/my5G-core
-git clone https://github.com/my5G/my5G-non3GPP-access.git my5G-core/src/ue
-cd my5G-core
-go build -o bin/ue -x src/ue/ue.go
+$ cd IoTSDGw-orchestrator
+$ git checkout atualizacao-core
+$ sudo make base
+$ sudo make non3gpp
 ```
