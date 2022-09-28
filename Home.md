@@ -1,11 +1,11 @@
 
-#### Welcome to the IOTSDGW_ORQUESTRATOR wiki!
+#### Welcome to the IOTSDGW_ORCHESTRATOR wiki!
 
 1) Installation: 
-    * [Pre-requisites](https://github.com/my5G/IOTSDGW_ORQUESTRATOR/wiki/Install-prerequisites)
-    * [From source](https://github.com/my5G/IOTSDGW_ORQUESTRATOR/wiki/Install-from-source)
+    * [Pre-requisites](https://github.com/my5G/IOTSDGW_ORCHESTRATOR/wiki/Install-prerequisites)
+    * [From source](https://github.com/my5G/IOTSDGW_ORCHESTRATOR/wiki/Install-from-source)
 
-2) Validating non-3GPP Access
+2) Validating non-3GPP Access:
    * [5G-Core Test]()
 
 3) Use cases:
