@@ -6,7 +6,7 @@
     * [From source](https://github.com/my5G/IOTSDGW_ORCHESTRATOR/wiki/Install-from-source)
 
 2) Validating non-3GPP Access:
-   * [5G-Core Test]()
+   * [5G-Core Test](https://github.com/my5G/IoTSDGw_orchestrator/wiki/5g-core-test)
 
 3) Use cases:
 
