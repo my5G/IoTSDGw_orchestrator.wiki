@@ -8,3 +8,9 @@ In order to use the UPF element, you must use the 5.0.0-23-generic or 5.4.x vers
    5.4.0-65-generic
 ```
 You will not be able to run most of the tests in [Test](https://github.com/free5gc/free5gc/wiki/Test) section unless you deploy a UPF.
+
+User-plane Supporting Packages
+```shell
+$ sudo apt -y update
+$ sudo apt -y install git gcc g++ cmake autoconf libtool pkg-config libmnl-dev libyaml-dev
+```
