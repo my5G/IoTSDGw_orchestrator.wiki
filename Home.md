@@ -5,11 +5,13 @@
     * [Pre-requisites](https://github.com/my5G/IOTSDGW_ORQUESTRATOR/wiki/Install-prerequisites)
     * [From source](https://github.com/my5G/IOTSDGW_ORQUESTRATOR/wiki/Install-from-source)
 
-2) [How to use](https://github.com/my5G/my5G-non3GPP-access/wiki/Usage)
+2) Validating non-3GPP Access
+   * UPF test
 
-3) Use case:
+3) Use cases:
 
     - For running [non3GPP-access](https://github.com/my5G/my5G-non3GPP-access) using an Wi-Fi connection, please check [here](https://github.com/LABORA-INF-UFG/paper-MCAK-2021).
+- For running [non3GPP-access](https://github.com/my5G/my5G-non3GPP-access) using an LoRaWAN connection, please check [here]().
 
 
 
